@@ -84,7 +84,7 @@ export const translations = {
         ]
     },
     en: {
-        role: "IT Specialist & Infrastructure",
+        role: "IT & Infrastructure Specialist",
         about: "Focus on System Administration, Networks, and HomeLabs. Enthusiast of Docker orchestration and MikroTik security.",
         skills: {
             infra: "Infrastructure & Servers",
