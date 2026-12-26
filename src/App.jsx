@@ -27,7 +27,7 @@ const CLOUD_RUNS = 'Authentik, Zabbix, Grafana, Uptime Kuma';
 
 const NAV_LINKS = ['skills', 'stack', 'projects', 'contact'];
 
-const EMAIL = 'contato@thomasjeferssonvaz.dev.br';
+const EMAIL = 'contato@mikrolabs.dev';
 const GITHUB = 'https://github.com/Thomas-Jefersson-Vaz';
 const LINKEDIN = 'https://www.linkedin.com/in/thomas-jefersson-vaz/';
 const STATUS_PROBE = 'https://auth.mikrolabs.dev/static/dist/assets/icons/icon.png';
