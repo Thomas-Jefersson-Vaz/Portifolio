@@ -4,4 +4,6 @@ services:
     container_name: portfolio
     ports:
       - "22534:80"
+    environment:
+      HOME_PING_HOST: ${HOME_PING_HOST:-}
     restart: unless-stopped

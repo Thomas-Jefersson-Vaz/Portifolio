@@ -1,6 +1,5 @@
 export const translations = {
     pt: {
-        greeting: '> Olá, Mundo!',
         role: "Especialista em TI & Infraestrutura",
         about: "Foco em Administração de Sistemas, Redes e HomeLab. Entusiasta de orquestração via Docker e segurança com MikroTik.",
         skills: {
@@ -12,78 +11,79 @@ export const translations = {
         projects: "Projetos de Destaque",
         contact: "Entre em contato",
         toggleLang: "Switch to English",
+        specs: { os: "Sistema", cpu: "CPU", ram: "RAM", disk: "Disco", band: "Banda" },
+        status: { up: "Online", down: "Fora do ar", checking: "Verificando", unknown: "Indisponível" },
+        topology: { title: "Como o homelab está ligado", home: "Casa", cloud: "Oracle Cloud", edge: "DNS, WAF, Access", mesh: "WireGuard site-to-site" },
+        stack: "Stack",
+        stackGroups: { base: "Base", network: "Rede e borda", identity: "Identidade", monitoring: "Monitoramento", automation: "Automação", data: "Dados", media: "Mídia" },
+        nav: { skills: "Habilidades", stack: "Stack", projects: "Projetos", contact: "Contato" },
+        cta: { email: "Enviar email", github: "Ver GitHub", linkedin: "Ver LinkedIn" },
+        contactTitle: "Contato",
+        contactText: "Tem um projeto em mente, uma vaga ou só quer trocar uma ideia sobre infraestrutura? Escreva.",
         items: {
             os: "Debian 12",
-            cpu: "I3-10100 4 Cores 8 Threads 4,30 GHz",
-            ram: "16Gb",
-            disk: "500Gb NVMe",
-            band: "500Mbps",
-            mikrotik: "MikroTik Rb750gr3",
-            vpn: "Tailscale/Headscale",
-            tunnel: "Cloudflare Tunnels",
+            cpu: "i3-10100 · 4C/8T · 4,30 GHz",
+            ram: "32 GB",
+            disk: "500 GB NVMe + 1 TB HDD",
+            band: "800 Mbps",
+            mikrotik: "MikroTik hEX (RB750Gr3)",
+            vpn: "WireGuard site-to-site",
+            tunnel: "Cloudflare Tunnel, WAF, Access",
+            dns: "AdGuard Home (DNS)",
             bots: "Discord Bots (JS/Node)",
             ai: "Local LLMs (Ollama)",
-            auth: "Authentik (SSO)",
-            snmp: "Monitoramento SNMP",
+            auth: "Authentik (SSO, LDAP)",
+            snmp: "Monitoramento SNMP do MikroTik",
             vps: {
-                os: "Oracle Ubuntu 24.04",
-                cpu: "VM.Standard.A1.Flex 4OCUs",
-                ram: "24Gb",
-                disk: "120Gb",
-                band: "4Gbps",
-
+                os: "Ubuntu 24.04 (ARM64)",
+                cpu: "Ampere A1 · 4 OCPU",
+                ram: "24 GB",
+                disk: "116 GB",
+                band: "4 Gbps"
             }
         },
         projectList: [
             {
                 title: "HomeLab Híbrido (Local + Cloud)",
-                iconUrl: "https://www.svgrepo.com/show/529863/server-minimalistic.svg",
                 href: "https://github.com/Thomas-Jefersson-Vaz",
-                desc: "Infraestrutura híbrida integrando servidor i3-10100 local com Oracle Cloud via Tailscale Mesh, superando CGNAT para comunicação estável.",
-                tags: ["Tailscale", "Oracle Cloud", "Hybrid", "CGNAT"]
+                desc: "Infraestrutura híbrida que une o servidor de casa (i3-10100) à Oracle Cloud por um túnel WireGuard site-to-site, com o MikroTik roteando entre as duas redes.",
+                tags: ["WireGuard", "Oracle Cloud", "MikroTik", "Docker"]
             },
             {
                 title: "Infraestrutura Pessoal",
-                iconUrl: "https://www.svgrepo.com/show/532033/cloud.svg",
                 href: "https://thomasjeferssonvaz.dev.br",
-                desc: "Ecossistema auto-hospedado no domínio thomasjeferssonvaz.dev.br com Cloudflare Tunnels e SSL automatizado.",
-                tags: ["Cloudflare", "Self-hosted", "SSL", "Tunnels"]
+                desc: "Ecossistema auto-hospedado em mikrolabs.dev e thomasjeferssonvaz.dev.br, com um Cloudflare Tunnel em cada servidor, WAF e login via Cloudflare Access.",
+                tags: ["Cloudflare", "Self-hosted", "WAF", "Access"]
             },
             {
                 title: "Media & Automation Stack",
-                iconUrl: "https://www.svgrepo.com/show/448068/movies.svg",
                 desc: "Pipeline de entretenimento com Jellyfin, *Arr Stack e qBittorrent/FlareSolverr para automação total de mídia.",
                 tags: ["Jellyfin", "*Arr Stack", "Docker", "Automation"]
             },
             {
                 title: "Security & Identity Management",
-                iconUrl: "https://www.svgrepo.com/show/524086/lock-password.svg",
                 desc: "Gestão centralizada com Authentik (SSO/LDAP), Vaultwarden para senhas e Portainer/pgAdmin para administração.",
                 tags: ["Authentik", "SSO", "Security", "Vaultwarden"]
             },
             {
                 title: "Monitoring & Observability",
-                iconUrl: "https://www.svgrepo.com/show/445892/monitoring-health.svg",
-                desc: "Monitoramento proativo com Prometheus, Grafana e Node-Exporter. Dashdot para visualização em tempo real.",
-                tags: ["Prometheus", "Grafana", "Dashdot", "Monitoring"]
+                desc: "Zabbix com agentes nos dois servidores, painéis no Grafana e Uptime Kuma para disponibilidade. Dashdot para visualização em tempo real.",
+                tags: ["Zabbix", "Grafana", "Uptime Kuma", "Dashdot"]
             },
             {
-                title: "Collaboration & Productivity",
-                iconUrl: "https://www.svgrepo.com/show/339083/collaboration.svg",
-                desc: "Ferramentas como AFFiNE e automação via n8n/Evolution API, suportadas por MySQL e PostgreSQL 17.",
-                tags: ["n8n", "PostgreSQL", "Redis", "Automation"]
+                title: "Automation & Workspaces",
+                desc: "Automação com n8n e Evolution API, e desktops no navegador com Kasm Workspaces.",
+                tags: ["n8n", "Evolution API", "Kasm", "Automation"]
             },
             {
                 title: "MikroTech Radio Bot",
-                iconUrl: "https://www.svgrepo.com/show/532711/music-note.svg",
                 href: "https://mikrolabs.dev/invite",
-                desc: "Bot do Discord para streaming de música sob demanda.",
-                tags: ["Discord", "Radio", "Music", "Automation"]
+                desc: "Bot do Discord para streaming de música sob demanda, com áudio servido pelo NodeLink.",
+                tags: ["Discord", "NodeLink", "Music", "Docker"]
             }
         ]
     },
     en: {
-        greeting: '> Hello, World!',
         role: "IT Specialist & Infrastructure",
         about: "Focus on System Administration, Networks, and HomeLabs. Enthusiast of Docker orchestration and MikroTik security.",
         skills: {
@@ -95,73 +95,75 @@ export const translations = {
         projects: "Featured Projects",
         contact: "Get in touch",
         toggleLang: "Mudar para Português",
+        specs: { os: "OS", cpu: "CPU", ram: "RAM", disk: "Disk", band: "Bandwidth" },
+        status: { up: "Online", down: "Down", checking: "Checking", unknown: "Unavailable" },
+        topology: { title: "How the homelab is wired", home: "Home", cloud: "Oracle Cloud", edge: "DNS, WAF, Access", mesh: "WireGuard site-to-site" },
+        stack: "Stack",
+        stackGroups: { base: "Base", network: "Network and edge", identity: "Identity", monitoring: "Monitoring", automation: "Automation", data: "Data", media: "Media" },
+        nav: { skills: "Skills", stack: "Stack", projects: "Projects", contact: "Contact" },
+        cta: { email: "Send email", github: "View GitHub", linkedin: "View LinkedIn" },
+        contactTitle: "Contact",
+        contactText: "Have a project in mind, an opportunity, or just want to talk infrastructure? Write to me.",
         items: {
             os: "Debian 12",
-            cpu: "I3-10100 4 Cores 8 Threads 4,30 GHz",
-            ram: "16Gb",
-            disk: "500Gb NVMe",
-            band: "500Mbps",
-            mikrotik: "MikroTik Rb750gr3",
-            vpn: "Tailscale/Headscale",
-            tunnel: "Cloudflare Tunnels",
+            cpu: "i3-10100 · 4C/8T · 4.30 GHz",
+            ram: "32 GB",
+            disk: "500 GB NVMe + 1 TB HDD",
+            band: "800 Mbps",
+            mikrotik: "MikroTik hEX (RB750Gr3)",
+            vpn: "WireGuard site-to-site",
+            tunnel: "Cloudflare Tunnel, WAF, Access",
+            dns: "AdGuard Home (DNS)",
             bots: "Discord Bots (JS/Node)",
             ai: "Local LLMs (Ollama)",
-            auth: "Authentik (SSO)",
-            snmp: "SNMP Monitoring",
+            auth: "Authentik (SSO, LDAP)",
+            snmp: "SNMP monitoring of the MikroTik",
             vps: {
-                os: "Oracle Ubuntu 24.04",
-                cpu: "VM.Standard.A1.Flex 4OCUs",
-                ram: "24Gb",
-                disk: "120Gb",
-                band: "4Gbps",
-
+                os: "Ubuntu 24.04 (ARM64)",
+                cpu: "Ampere A1 · 4 OCPU",
+                ram: "24 GB",
+                disk: "116 GB",
+                band: "4 Gbps"
             }
         },
         projectList: [
             {
                 title: "Hybrid HomeLab (Local + Cloud)",
-                iconUrl: "https://www.svgrepo.com/show/529863/server-minimalistic.svg",
                 href: "https://github.com/Thomas-Jefersson-Vaz",
-                desc: "Hybrid infrastructure integrating local i3-10100 server with Oracle Cloud via Tailscale Mesh, overcoming CGNAT.",
-                tags: ["Tailscale", "Oracle Cloud", "Hybrid", "CGNAT"]
+                desc: "Hybrid infrastructure joining the home server (i3-10100) to Oracle Cloud over a site-to-site WireGuard tunnel, with the MikroTik routing between the two networks.",
+                tags: ["WireGuard", "Oracle Cloud", "MikroTik", "Docker"]
             },
             {
                 title: "Personal Infrastructure",
-                iconUrl: "https://www.svgrepo.com/show/532033/cloud.svg",
                 href: "https://thomasjeferssonvaz.dev.br",
-                desc: "Self-hosted ecosystem on thomasjeferssonvaz.dev.br with Cloudflare Tunnels and automated SSL.",
-                tags: ["Cloudflare", "Self-hosted", "SSL", "Tunnels"]
+                desc: "Self-hosted ecosystem on mikrolabs.dev and thomasjeferssonvaz.dev.br, with a Cloudflare Tunnel on each server, WAF, and sign-in through Cloudflare Access.",
+                tags: ["Cloudflare", "Self-hosted", "WAF", "Access"]
             },
             {
                 title: "Media & Automation Stack",
-                iconUrl: "https://www.svgrepo.com/show/448068/movies.svg",
                 desc: "Entertainment pipeline with Jellyfin, *Arr Stack, and qBittorrent/FlareSolverr for full media automation.",
                 tags: ["Jellyfin", "*Arr Stack", "Docker", "Automation"]
             },
             {
                 title: "Security & Identity Management",
-                iconUrl: "https://www.svgrepo.com/show/524086/lock-password.svg",
                 desc: "Centralized management with Authentik (SSO/LDAP), Vaultwarden, and Portainer/pgAdmin for administration.",
                 tags: ["Authentik", "SSO", "Security", "Vaultwarden"]
             },
             {
                 title: "Monitoring & Observability",
-                iconUrl: "https://www.svgrepo.com/show/445892/monitoring-health.svg",
-                desc: "Proactive monitoring with Prometheus, Grafana, and Node-Exporter. Dashdot for real-time visualization.",
-                tags: ["Prometheus", "Grafana", "Dashdot", "Monitoring"]
+                desc: "Zabbix with agents on both servers, Grafana dashboards, and Uptime Kuma for availability. Dashdot for real-time visualization.",
+                tags: ["Zabbix", "Grafana", "Uptime Kuma", "Dashdot"]
             },
             {
-                title: "Collaboration & Productivity",
-                iconUrl: "https://www.svgrepo.com/show/339083/collaboration.svg",
-                desc: "Tools like AFFiNE and automation via n8n/Evolution API, supported by MySQL and PostgreSQL 17.",
-                tags: ["n8n", "PostgreSQL", "Redis", "Automation"]
+                title: "Automation & Workspaces",
+                desc: "Automation with n8n and Evolution API, plus in-browser desktops with Kasm Workspaces.",
+                tags: ["n8n", "Evolution API", "Kasm", "Automation"]
             },
             {
                 title: "MikroTech Radio Bot",
-                iconUrl: "https://www.svgrepo.com/show/532711/music-note.svg",
                 href: "https://mikrolabs.dev/invite",
-                desc: "Discord bot for music streaming on demand",
-                tags: ["Discord", "Radio", "Music", "Automation"]
+                desc: "Discord bot for music streaming on demand, with audio served by NodeLink.",
+                tags: ["Discord", "NodeLink", "Music", "Docker"]
             }
         ]
     }

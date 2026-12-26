@@ -1,6 +1,6 @@
 # 🖥️ Thomas Jefersson Vaz — Portfolio
 
-Personal portfolio website built with **React + Vite**, featuring a dark glassmorphism Bento Grid layout, bilingual support (PT-BR / EN), live infrastructure status badges, and smooth animations.
+Personal portfolio website built with **React + Vite**, featuring a diagram of the real homelab with live status, and bilingual support (PT-BR / EN).
 
 **Live:** [thomasjeferssonvaz.dev.br](https://thomasjeferssonvaz.dev.br)
 
@@ -10,14 +10,12 @@ Personal portfolio website built with **React + Vite**, featuring a dark glassmo
 
 ## ✨ Features
 
-- **Bento Grid layout** — responsive 1 → 2 → 3 column grid
 - **Bilingual** — PT-BR / EN toggle with full translation support
-- **Live status row** — HomeLab uptime (via [Uptime Kuma](https://up.mikrolabs.dev/status/main)) + domain links
-- **Tech Stack marquee** — animated horizontal ticker with tool logos
-- **Project cards** — 7 self-hosted projects with icons, tags, and external links
+- **Homelab diagram** — Cloudflare, home server and Oracle VPS; the VPS lights up while Authentik (`auth.mikrolabs.dev`) answers, home while it answers a ping from the VPS
+- **Stack** — tools grouped by role
+- **Projects** — 7 self-hosted projects with tags and external links
 - **Skills section** — HomeLab & Oracle VPS specs + networking tools
 - **Contact section** — direct email CTA + LinkedIn
-- **Cursor glow** — subtle radial gradient follows the cursor
 - **Smooth scroll** — inertial scrolling via [Lenis](https://lenis.darkroom.engineering/)
 - **Dockerized** — ready to self-host with a single command
 
@@ -58,6 +56,8 @@ docker compose up -d
 
 The site is served as a static build via Nginx on port **80**.
 
+Set `HOME_PING_HOST` to an address the container can ping to enable the home status light. Only `up` or `down` is published.
+
 ---
 
 ## 📁 Project Structure
@@ -70,7 +70,7 @@ src/
 └── lib/
     └── cn.js        — clsx + tailwind-merge helper
 public/
-├── icons/           — Local SVG project icons
+├── ico.svg          — Favicon
 └── og-image.png     — Open Graph social preview image
 ```
 
@@ -84,8 +84,7 @@ To add a new project:
 ```js
 {
   title: "My Project",
-  iconUrl: "/icons/my-icon.svg",  // or a URL
-  href: "https://github.com/...", // optional — makes the card clickable
+  href: "https://github.com/...", // optional — makes the row clickable
   desc: "Short description.",
   tags: ["Tag1", "Tag2"]
 }
