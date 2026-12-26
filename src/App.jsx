@@ -203,6 +203,10 @@ const Hero = ({ t }) => (
           <Github size={16} strokeWidth={1.5} />
           {t.cta.github}
         </a>
+        <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className="btn-secondary">
+          <Linkedin size={16} strokeWidth={1.5} />
+          {t.cta.linkedin}
+        </a>
       </div>
     </motion.div>
 
